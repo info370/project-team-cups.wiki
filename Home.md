@@ -1,5 +1,5 @@
 Welcome to the project-team-cups wiki!
-Potential Questions
+## Potential Questions
 
 #Question 1:How do rates of development in Seattle neighborhoods compare between Mandatory Housing Affordability (MHA) re-zoned neighborhoods and unaffected neighborhoods?
 
