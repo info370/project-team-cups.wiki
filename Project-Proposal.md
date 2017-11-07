@@ -24,19 +24,23 @@ Check-ins : Fridays 12PM
 - Demonstrating that our initial assumptions about the data we have available to us is valid  
 - Evaluating our scope based on our findings
 - Dividing further responsibilities and clarifying group member’s expectations of project
+
 **Week 7 Midpoint Check (11/17)**
 - Check to see how much we have gotten done and how much more we would need to do
 - Estimate the time that the rest of the study would take and prioritize accordingly
+
 **Week 8.5 Evaluation (11/24)**
 - Confirm that our project is on schedule for completion
 - Confirm that our project answers the research question
+
 **Final deliverable Check (12/1)**
 - Ensure that our project is functioning as we desire it to be
 - Push up final changes, delegate final responsibilities, and plan project presentation
+
 **Final Presentation (12/4 & 12/6)**
 
 # Potential Risks:
--** Not enough data to fully conduct our research**
+** Not enough data to fully conduct our research**
 Mitigation: If we don’t have enough data related to our research question, we could change our research question slightly to gear it towards a different decision maker.
 i.e. if our decision makers are the home buyers and we can’t find the data for average mortgage payment, then we could change our direction towards trying to find data for small business owners and how much rent they pay on average in Seattle and how that compares to the raises in minimum house price
 **- Data sources we found are too broad** 
