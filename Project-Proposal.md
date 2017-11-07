@@ -40,13 +40,11 @@ Check-ins : Fridays 12PM
 **Final Presentation (12/4 & 12/6)**
 
 # Potential Risks:
-Not enough data to fully conduct our research
+1. Not enough data to fully conduct our research  
+Mitigation: If we don’t have enough data related to our research question, we could change our research question slightly to gear it towards a different decision maker.
+i.e. if our decision makers are the home buyers and we can’t find the data for average mortgage payment, then we could change our direction towards trying to find data for small business owners and how much rent they pay on average in Seattle and how that compares to the raises in minimum house price
 
-*Mitigation: If we don’t have enough data related to our research question, we could change our research question slightly to gear it towards a different decision maker.
-**i.e. if our decision makers are the home buyers and we can’t find the data for average mortgage payment, then we could change our direction towards trying to find data for small business owners and how much rent they pay on average in Seattle and how that compares to the raises in minimum house price
-
-Data sources we found are too broad
-
-(Mitigation: Scope our research question down to be more specific and find more data sources to support the redefined research question
+2. Data sources we found are too broad  
+Mitigation: Scope our research question down to be more specific and find more data sources to support the redefined research question
 
 
