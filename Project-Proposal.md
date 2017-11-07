@@ -1,4 +1,4 @@
-#Decision Context
+# Decision Context
 
 With more than 1,100 new residents per week, it’s safe to say that Seattle is experiencing unprecedented growth. A burgeoning tech economy, nearby industrial centers, desirable cultural hubs, and a transit system to link them all together is a captivating draw for many potential newcomers. There are several aspects of this growth that are very beneficial for current and future residents; more jobs along the economic spectrum and general investment in neighborhoods have the potential to increase the wellbeing of many Seattleites. However, with this influx comes some deleterious consequences as well - mostly in regards to increases in cost of living. These increases are largely due to rising demand for housing, driving up property values. The reason for this is simple. With more people coming into the city with well paying jobs, the more property owners can ask of purchasers or renters in both residential and commercial buildings. 
 There are few who wouldn’t call what’s happening with housing in Seattle a crises. However, taking one step from ascribing the problem to forming a potential solution and you’ll see the many factions arise, generally based on political orientation. Some say that we need rent control, a set of policies that regulates the price that can be asked of renters based on income and cost of living. Others say that Seattle should relax regulations on land so that demand can be met by constructing enough housing to satisfy current demand. There are issues presented by both arguments. With rent control, many argue that the issue of demand is not addressed. This perspective holds that developers will not have adequate incentive to build additional housing, however the desire to live in Seattle will still exist due to jobs and such, therefore those who wish to live in the city will instead opt to settle in outlying areas, increasing urban sprawl and traffic. Advocates of deregulation are opposed because of the issue of displacement and destruction that comes with new development. If developing becomes increasingly profitable there is little stopping firms from purchasing land to develop higher density uses, changing houses to apartments and apartments to midrises. This trend threatens neighborhoods like the Central District which was shaped by exclusionary housing policies like redlining and racially restrictive covenants, who have developed a robust set of assets serving the specific needs of the historically black community such as medical centers, parks, religious centers, and senior living homes.
@@ -9,7 +9,7 @@ Our question is: Which alternative should Seattle choose for the EIS of the Mand
 
 We’ll be analyzing data for permits from Department of Construction and Permitting, data for property value from King County Assessor's Office and possibly Zillow, data for current zoning from office of Planning and Development, data for changes in zoning from City of Seattle HALA committee and office of Planning and Development.
 
-#Technical Description
+# Technical Description
 Our final product will be a Shiny app, in order to showcase our findings and summarize our takeaways and recommendations from our data collection.
 As of now, a specific data collection challenge is that much of the data that we have found is in charts and visualizations from the City of Seattle, either finding the original data or extracting the data from charts will be one of our first challenges. I anticipate that we will have to use web scraping and data cleaning for this project, and while we have gone over these in class, these are fairly new skills that we will need to solidify throughout our project. We will have to deal with new libraries and becoming acquainted with the capabilities of those libraries for our data wrangling purposes.
 
@@ -17,7 +17,7 @@ As we plan how conduct our analysis, modeling will be a challenge as well as a n
 
 Some of the major challenges that we anticipate is combining all the data and cleaning it to only have relevant data, as well as clearly drawing the line between each milestones. In our project plan, we anticipated in dividing the project into four checkpoints and logistically figuring out if we accomplished our goals for each section might be a difficult call. In addition, with our limited knowledge with data wrangling and data modeling, another challenge might be finding the right data modeling to represent our data. 
 
-#Project Plan:
+# Project Plan:
 Check-ins : Fridays 12PM
 End of Week 6 Deliverable (11/10)
 Demonstrating that our initial assumptions about the data we have available to us is valid  
@@ -34,7 +34,7 @@ Ensure that our project is functioning as we desire it to be
 Push up final changes, delegate final responsibilities, and plan project presentation
 **Final Presentation (12/4 & 12/6)**
 
-#Potential Risks:
+# Potential Risks:
 Not enough data to fully conduct our research
 Mitigation: If we don’t have enough data related to our research question, we could change our research question slightly to gear it towards a different decision maker.
 i.e. if our decision makers are the home buyers and we can’t find the data for average mortgage payment, then we could change our direction towards trying to find data for small business owners and how much rent they pay on average in Seattle and how that compares to the raises in minimum house price
