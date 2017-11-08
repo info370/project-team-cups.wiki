@@ -1,4 +1,6 @@
-Welcome to the project-team-cups wiki!
+Welcome to the project-team-cups wiki!  
+Our Team:  
+
 Jenny Lee  
 
 Zhanna Voloshina  
