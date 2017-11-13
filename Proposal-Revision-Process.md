@@ -56,7 +56,8 @@ Now that you understand your feedback, you must now understand what to do with i
     - Inform the city council on their decision on whether to upzone a neighborhood:   
         * Property value  
         * Median income  
-        * Other parameters  
+        * Other parameters    
+
 **5. Future Planning**  
 * For our MVP:  
     - Drop-down list of the different zones in Seattle  
