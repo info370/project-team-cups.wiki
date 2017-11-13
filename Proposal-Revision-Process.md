@@ -32,7 +32,7 @@ Review the feedback that you have received from peers and instructors as GitHub 
 ## Feedback From Instructor
 
 **1. Show evidence for and against each decision option**  
-*Show expected outcome for each policy choice and justification for it  
+* Show expected outcome for each policy choice and justification for it  
 
 **2. Add statistics/numbers about the impact of price increases**  
 
@@ -102,7 +102,8 @@ Now that you understand your feedback, you must now understand what to do with i
 
 **2. Add statistics/numbers about the impact of price increases**  
 *Similar feedback given to us by other groups, we plan to integrate additional statistics and numbers into our project proposal.  
-**3. Working with other teams for historical precedence **  
+
+**3. Working with other teams for historical precedence**     
 * We plan to speak with data seyance and see what models they are working with.  
 
 **4. Impacts of zoning changes**  
