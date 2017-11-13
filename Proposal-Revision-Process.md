@@ -31,6 +31,33 @@ Review the feedback that you have received from peers and instructors as GitHub 
 
 ## Feedback From Instructor
 
+**1. Show evidence for and against each decision option**  
+*Show expected outcome for each policy choice and justification for it  
+
+**2. Add statistics/numbers about the impact of price increases**  
+
+**3. Working with other teams for historical precedence**   
+* Making/finding models from econ and other work that predicts changes given some policies  
+* Then use the data from seattle as input to those models, or see if they replicate with historical data  
+
+**4. Impacts of zoning changes**   
+* On what variables?  
+* How will they be measured?  
+* Where this data is from?  
+
+**5. Reach out to actual decision makers**   
+* Ask what would be helpful to them
+
+**6. Be more concrete**  
+* Define what information you’re seeking from which datasets  
+* Assign specific tasks to specific team members  
+* Inform your decisions as you execute - make them concrete and describe how you will do each one.  
+
+**7. Make a mockup of your project artifact and show it to policy makers**  
+
+**8. Address choices and possible outcomes, not just audience and data**  
+
+**9. Add actual research questions towards the decision context**  
 
 
 # Step 2: Decide how to integrate feedback  
@@ -46,7 +73,7 @@ Now that you understand your feedback, you must now understand what to do with i
 * We did not realize that the formatting on Github was Markdown so we just copied and pasted from our Google Document without double checking. This made it hard to read for our audience. Since then, we changed the formatting for our Project Proposal and made it easier for our audience to read by sectioning large chunks of text.  
 
 **3. Integrate statistics and numbers**  
-* We plan to integrate some statistics regarding Seattle’s current median income, and potentially more specifically median income in certain neighborhoods. We can also include how many neighborhoods have already been up-zoned out of the total amount of neighborhoods in Seattle.  
+* We plan to integrate some statistics regarding Seattle’s current median income, and potentially more specifically median income in certain neighborhoods. We can also include how many neighborhoods have already been up-zoned out of the total amount of neighborhoods in Seattle. There is also figures that estimate the number of new developments that will occur under each alternative.
 * Impact of price increases to our audience - how a certain price change could affect our stakeholders  
 
 **4. Define decision context**   
@@ -70,3 +97,31 @@ Now that you understand your feedback, you must now understand what to do with i
     - Clicking on “click for more” will open a new page that includes more detailed information regarding the zone and options for decisions  
 
 ## Integrating Feedback From Instructor
+**1. Show evidence for and against each decision option**  
+* We plan on going more into detail in our project proposal about how we plan to inform our policy makers about the decisions options, and what specific evidence we plan to use.  
+
+**2. Add statistics/numbers about the impact of price increases**  
+*Similar feedback given to us by other groups, we plan to integrate additional statistics and numbers into our project proposal.  
+**3. Working with other teams for historical precedence **  
+* We plan to speak with data seyance and see what models they are working with.  
+
+**4. Impacts of zoning changes**  
+* Addressing how these (upward) zoning changes generally increase property value by increasing development capacity.  
+* Property values seems to be our focus as of now.  
+
+**5. Reach out to actual decision makers** 
+* We emailed the City of Seattle web team to try and get additional data, but due to time constraints and the busy nature of our decision makers, we are planning our project around the assumption that we will not have a chance to work with them.  
+
+**6. Be more concrete**  
+* We plan on making our milestones more concrete with exactly what we plan to have done at each point in time, as well as expectations and which decisions we will be informing at each milestone.   
+
+**7. Make a mockup of your project artifact**
+* Our plan for our artifact will be something that we can show to policy makers to help them inform their decision, so when we finish our Shiny app (plan for it will be detailed in our project proposal revision), we can show it to our policy makers if they are in contact with us.   
+
+**8. Address choices and possible outcomes, not just audience and data**
+* Now that the final EIS is released - our decision context has changed. There are 4 options rather than three. The preferred alternative is a combination of their prior listed decision 2 and 3. The Seattle City Council decision will still be about how they want to implement zoning based on these choices. Our work will be expanding the possible outcomes by modeling price increases.  
+
+**9. Add actual research questions towards the decision context**  
+* The first might be "What is the magnitude of effects of zoning on housing and rental prices, according to prior research?"
+We plan on including three research questions, as well as different ways we can define evidence for our policy makers.  
+
