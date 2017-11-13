@@ -2,6 +2,8 @@
 
 Review the feedback that you have received from peers and instructors as GitHub issues. Ensure you understand what each piece of feedback is saying.
 
+## Feedback we received
+
 
 
 # Step 2: Decide how to integrate feedback  
