@@ -101,7 +101,7 @@ Now that you understand your feedback, you must now understand what to do with i
 * We plan on going more into detail in our project proposal about how we plan to inform our policy makers about the decisions options, and what specific evidence we plan to use.  
 
 **2. Add statistics/numbers about the impact of price increases**  
-*Similar feedback given to us by other groups, we plan to integrate additional statistics and numbers into our project proposal.  
+* Similar feedback given to us by other groups, we plan to integrate additional statistics and numbers into our project proposal.  
 
 **3. Working with other teams for historical precedence**     
 * We plan to speak with data seyance and see what models they are working with.  
