@@ -2,7 +2,7 @@
 
 Review the feedback that you have received from peers and instructors as GitHub issues. Ensure you understand what each piece of feedback is saying.
 
-## Feedback we received
+## Feedback From Our Peers
 
 **1. Narrow down (data source too broad)**    
 * Make sure your data is reflecting the right answers/decisions  
@@ -29,12 +29,15 @@ Review the feedback that you have received from peers and instructors as GitHub 
 * What will your shiny app look like?  
 * How will this affect the decision of the stakeholders?  
 
+## Feedback From Instructor
+
+
 
 # Step 2: Decide how to integrate feedback  
 
 Now that you understand your feedback, you must now understand what to do with it. Although your peers and instructors provided feedback with your best intentions in mind, the feedback may not be useful to you. Discuss and justify what feedback you will incorporate and what feedback you will ignore.
 
-## Integrating your feedback
+## Integrating feedback from our peers
 
 **1. Narrow down our data (our data source is too broad)**     
 * We plan to incorporate this into our project proposal by specifically stating which datasets we use and how we will use them to inform our decision context.  
@@ -65,3 +68,5 @@ Now that you understand your feedback, you must now understand what to do with i
 * With more time:  
     - Interactive map of Seattle, where clicking on a zone in the map will open more information about the zone  
     - Clicking on “click for more” will open a new page that includes more detailed information regarding the zone and options for decisions  
+
+## Integrating Feedback From Instructor
