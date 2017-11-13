@@ -49,18 +49,18 @@ Now that you understand your feedback, you must now understand what to do with i
 **4. Define decision context**   
 * We plan to continue adding some additional information around the decision context based on some of the feedback. Additions include defining zoning, describing the individual city council members as the main audience, and including more statistics and figures for our background.  
 * Define questions regarding decision context:  
-- What is affordability in seattle?  
-- What is zoning?  
-- How is zoning defined in seattle?  
+    - What is affordability in seattle?  
+    - What is zoning?  
+    - How is zoning defined in seattle?  
 * Define our decision maker clearly  
-- Inform the city council on their decision on whether to upzone a neighborhood:   
-** Property value  
-** Median income  
-** Other parameters  
+    - Inform the city council on their decision on whether to upzone a neighborhood:   
+        * Property value  
+        * Median income  
+        * Other parameters  
 **5. Future Planning**  
 * For our MVP:  
-- Drop-down list of the different zones in Seattle  
-- Clicking on one of the zones will  
+    - Drop-down list of the different zones in Seattle  
+    - Clicking on one of the zones will  
 * With more time:  
-- Interactive map of Seattle, where clicking on a zone in the map will open more information about the zone  
-- Clicking on “click for more” will open a new page that includes more detailed information regarding the zone and options for decisions  
+    - Interactive map of Seattle, where clicking on a zone in the map will open more information about the zone  
+    - Clicking on “click for more” will open a new page that includes more detailed information regarding the zone and options for decisions  
