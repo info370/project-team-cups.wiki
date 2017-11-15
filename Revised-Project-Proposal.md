@@ -94,4 +94,21 @@ Jenny:
 * Create project pitch and presentation   
 * QA Testing   
 
-### Final Presentation (12/4 & 12/6)
+### Final Presentation (12/4 & 12/6)  
+
+## Future Plans:   
+With the limited time that we have for this project, we plan on using the Shiny app in developing our most viable product (MVP) with a dropdown list of the different zones in the City of Seattle, then making it more interactive and visually appealing with more time. In our MVP, the page will initially be a dropdown list of the different zones/neighborhoods in Seattle. By clicking on one of the options, the user will be able to see a detailed breakdown of the specific neighborhood - showing impacts of each alternative as well as relevant current characteristics from census data. With more time to develop, we plan on creating an interactive map of the City of Seattle, where hovering over a particular zone in the map will open a hover text box to indicate how much that area has up-zoned by (if any). By clicking on that area, or clicking “click for more information” in the text box, it will open a new page that would include more detailed information regarding the zone and the four alternative decision options and how each would affect that particular area.   
+
+Our goal with this project is to inform policy makers, residents and other stakeholders on how each of the different alternatives in the EIS decision would affect that particular zone - focusing on the next 5 years. By contacting our local policy makers and showing them this data, we hope to impact their decision in making the right choice between the four alternatives of (1) no-action, (2) initial MHA zoning increase (3) opportunity/displacement based MHA zoning, or (4) combination of the latter two.   
+
+## Potential Risks:
+**Not enough data to fully conduct our research**   
+
+**Mitigation:** If we don’t have enough data related to our research question, we could change our research question slightly to gear it towards a different decision maker. i.e. if our decision makers are the home buyers and we can’t find the data for average mortgage payment, then we could change our direction towards trying to find data for small business owners and how much rent they pay on average in Seattle and how that compares to the raises in minimum house price  
+
+**Data sources we found are too broad**  
+
+**Mitigation:** Scope our research question down to be more specific and find more data sources to support the redefined research question  
+
+## Revision Process: 
+After reviewing feedback from both our peers and our instructors, we defined 5 high level points that accurately summarized the feedback we received. We also added descriptions and details on each of these high level points. After this, we brainstormed and documented how we would implement each of the points. We decided to incorporate all of the feedback we received because we felt that they were all valid points that would make our project better. 
