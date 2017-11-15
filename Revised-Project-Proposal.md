@@ -5,12 +5,15 @@ Check-ins : Fridays 12PM
 Nathan:  
 * continue doing research on housing regulations and history  
 * find more data sources with up to date data on Seattle housing  
+
 Zhanna:  
 * Find and wrangle more data sources with up to date data on Seattle housing  
 * Design final artifact  
+
 Joycie:  
 * Create more concrete tasks for project plan  
 * Brainstorm design for final artifact  
+
 Jenny:  
 * Brainstorm design for final artifact  
 * Define what parameters we should include in the analysis and work with team to integrate them into the design  
@@ -19,7 +22,7 @@ Jenny:
 Nathan:  
 * Create descriptions for each of the neighborhood pages  
 * Reach out to policy makers  
-* Build visual for a parameter for each neighborhood  
+* Build visual for a parameter for each neighborhood     
 Zhanna:  
 * Find and wrangle more data sources with up to date data on Seattle housing  
 * Build main page of artifact  
