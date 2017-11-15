@@ -3,8 +3,8 @@
 Welcome to the Emerald City. With more than 1,100 new residents per week, it’s safe to say that Seattle is experiencing unprecedented growth. A burgeoning tech economy, nearby industrial centers, desirable cultural hubs, and a transit system to link them all together is a captivating draw for many potential newcomers. 
 
 There are several aspects of this growth that are very beneficial for current and future residents; more jobs along the economic spectrum and general investment in neighborhoods have the potential to increase the wellbeing of many Seattleites. However, with this influx comes some deleterious consequences as well - mostly in regards to increases in cost of living. Rental rates have increased by an astounding fifty seven percent over six years. While median household income has only risen by approximately twenty percent over the same period (American Community Survey.) However, a closer look at demographic shifts from 2010 - 2014 produced by Redfin in the following two graphics reveals that this increase is likely connected to the changes in number of households of different earnings.  
-![graph](/graph2.jpg)  
-![map](/map.jpg)
+[[/graph2.jpg]]  
+[[/map.jpg]]
 These increases are largely due to rising demand for housing, driving up property values. The reason for this is simple. With more people coming into the city with well paying jobs, the more property owners can ask of purchasers or renters in both residential and commercial buildings. However, the solutions are not so simple.   
 
 ### Historical Precedence
