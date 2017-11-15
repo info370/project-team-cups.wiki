@@ -23,14 +23,17 @@ Nathan:
 * Create descriptions for each of the neighborhood pages  
 * Reach out to policy makers  
 * Build visual for a parameter for each neighborhood     
+
 Zhanna:  
 * Find and wrangle more data sources with up to date data on Seattle housing  
 * Build main page of artifact  
 * Build visual for a parameter for each neighborhood  
+
 Joycie:  
 * Find and wrangle more data sources with up to date data on Seattle housing  
 * Build functional drop down that links to each neighborhood  
 * Build visual for a parameter for each neighborhood  
+
 Jenny:   
 * Find and wrangle more data sources with up to date data on Seattle housing  
 * Build visual for a parameter for each neighborhood   
@@ -39,15 +42,18 @@ Jenny:
 Nathan: 
 * Reach out to policy makers    
 * QA Testing   
-* Build and find resources for “Click for more” function   
+* Build and find resources for “Click for more” function  
+ 
 Zhanna:
 * Integrate map into main page   
 * Complete and connect visuals to respective neighborhoods   
 * QA Testing   
+
 Joycie:
 * Integrate map into main page   
 * Complete and connect visuals to respective neighborhoods  
 * QA Testing   
+
 Jenny:   
 * Create project pitch and presentation   
 * QA Testing   
