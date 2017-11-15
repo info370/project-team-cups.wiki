@@ -3,8 +3,9 @@
 Welcome to the Emerald City. With more than 1,100 new residents per week, it’s safe to say that Seattle is experiencing unprecedented growth. A burgeoning tech economy, nearby industrial centers, desirable cultural hubs, and a transit system to link them all together is a captivating draw for many potential newcomers. 
 
 There are several aspects of this growth that are very beneficial for current and future residents; more jobs along the economic spectrum and general investment in neighborhoods have the potential to increase the wellbeing of many Seattleites. However, with this influx comes some deleterious consequences as well - mostly in regards to increases in cost of living. Rental rates have increased by an astounding fifty seven percent over six years. While median household income has only risen by approximately twenty percent over the same period (American Community Survey.) However, a closer look at demographic shifts from 2010 - 2014 produced by Redfin in the following two graphics reveals that this increase is likely connected to the changes in number of households of different earnings.  
-[[/graph2.jpg]]  
-[[/map.jpg]]
+
+> refer to graph2.jpg and map.jpg  
+
 These increases are largely due to rising demand for housing, driving up property values. The reason for this is simple. With more people coming into the city with well paying jobs, the more property owners can ask of purchasers or renters in both residential and commercial buildings. However, the solutions are not so simple.   
 
 ### Historical Precedence
@@ -21,7 +22,7 @@ The main options are no-action (alternative 1) where the city stops all changes 
 
 To explain the opportunity/displacement further - this essentially identifies with urban villages have high or low opportunity, this would make an area more desirable due to access to transit, amenities, jobs, etc. It also identifies urban villages that have high or low risk of displacement, which would make an area less resilient to increased property values due to the higher proportion of renters. Based on a matrix of high versus low opportunity and displacement risk, a new zoning map takes into account. The following graphics, provided in EIS, shows the estimated 20 year growth scenarios under each alternative in terms of total housing and income restricted housing.    
 
-![graph](/graph1.jpg)  
+> refer to graph1.jpg  
 
 The ultimate decision makers are the Seattle City Council and the Mayor. There are currently nine members of the City Council, representing seven voting districts as well as two at-large members representing the whole city. Generally, the members of the Council have been favorable of MHA, passing each proposal unanimously - although amendments generally are more contested. Jenny Durkhan, the mayor-elect has also stated her support of MHA and HALA throughout her time in the campaign trail. The same goes for newly elected Theresa Mosqueda in the City Council. It is clear that the general MHA policy will continue to be implemented. The question isn’t whether or not these upzones will be implemented, but rather what form they will take when it reaches the Mayor’s desk.   
 
