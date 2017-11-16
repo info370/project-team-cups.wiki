@@ -1,3 +1,4 @@
+https://docs.google.com/document/d/1788xCBrTHi1ZfjuUO4KLgeKgy4PU4syKto2rODiVicI/edit#
 ## Decision Context   
 ### Intro   
 Welcome to the Emerald City. With more than 1,100 new residents per week, it’s safe to say that Seattle is experiencing unprecedented growth. A burgeoning tech economy, nearby industrial centers, desirable cultural hubs, and a transit system to link them all together is a captivating draw for many potential newcomers. 
