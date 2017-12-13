@@ -18,9 +18,9 @@ if(!require(shinyWidgets)){install.packages("shinyWidgets"); require(shinyWidget
 ```
 
 # Read our Technical Desciption in the following link. 
-# View our code below.
 https://docs.google.com/a/uw.edu/document/d/1gOuzRaODkoJyqCE7FUwQZqj3UbQ9KmR1fhXqL2XVQ3s/edit?usp=sharing
 
+# View our code below.
 
 ### Downloading and Cleaning the Data
 
